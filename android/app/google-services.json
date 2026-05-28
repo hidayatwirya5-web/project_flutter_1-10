@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "555561028733",
+    "project_id": "uts-mobile-pertemuan10",
+    "storage_bucket": "uts-mobile-pertemuan10.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:555561028733:android:4d1ef17e3a42f9d0afb514",
+        "android_client_info": {
+          "package_name": "com.example.utss"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDWTFcDUA8gZA16niKJlYdJFpcnxBzYa8o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
